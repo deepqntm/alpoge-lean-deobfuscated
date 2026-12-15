@@ -122,6 +122,7 @@ w101979	otherPoint_ne
 w101995	hInitialBound3
 w102025	partialTransfer_chainIndex_of_le
 w102026	GateInput
+w102030	binaryPolyCoeffL1Norm_linearForm_le
 w102092	linear_coeff_mem
 w102110	toFiltration_restrict
 w102124	hKDef3
@@ -1596,6 +1597,7 @@ w124424	hMeasureLeft
 w124429	control_mul_of_valuation_le
 w124431	half_integer_mass_zero_and_step_eq
 w124446	tupleExpWeight_eq_weight_or_one
+w124469	renamePairToTripleCoords
 w124476	ringHom_aeval_comm
 w124499	period_matrices_of_integral_pairing
 w124505	stageScale_succ_pos
@@ -1623,6 +1625,7 @@ w124754	encard_roots_le_nat_degree
 w124770	hSigmaPow
 w124771	orientedFactor_bounds
 w124780	sl2_defect_lemma
+w124793	coeff_homogenizeIntPoly_single
 w124797	eq_of_rational_linear_probes
 w124809	hOneLeHn2
 w124848	tower_mono
@@ -2059,6 +2062,7 @@ w131841	theta_data_of_period_lattice_map
 w131883	volume_atom_valid
 w131897	SampleDomain
 w131902	hAuxBound5
+w131919	abs_coeff_graphRelationPoly_le_binaryPolyCoeffL1Norm
 w131924	j_denominator_bound_threshold_2170
 w131939	logBound
 w131946	hOneLeSigma
@@ -3211,6 +3215,7 @@ w149655	deriv_derivWeierstrassP_eq
 w149659	interpolationMatrix2
 w149672	norm_expTwoPiI
 w149684	FieldDescentRecursion
+w149688	computable_nat_sub
 w149695	homogenizedComp
 w149732	ProductIdentitiesReduction
 w149757	bounded_principal_relation
@@ -3538,6 +3543,7 @@ w154764	integerLogHeight_of_pos
 w154783	hInftyBound
 w154790	first_coord_measurable_memLp
 w154810	exists_off_support
+w154830	AuxiliaryPolynomialExists
 w154831	lower_consequence_of_height_lower
 w154837	hPSpec5
 w154840	homogeneous_scaledPlane
@@ -3546,6 +3552,7 @@ w154854	dim_upperTail_inf_lower_le
 w154870	periodCompat
 w154882	nonsingular_point_out
 w154901	exists_bounded_vanishing_polynomial
+w154911	binaryPolyCoeffL1Norm_sum_le
 w154928	level_order_perm_univ
 w154964	pow_dvd_truncSymPow_mul_symPow
 w154976	adjacent_level_order
@@ -3815,6 +3822,7 @@ w159225	theta_pair_coordinates_result
 w159237	ProjectiveLifts
 w159254	smul_coord_vanish_below
 w159276	quotient_mem_graded_submodule_iff
+w159281	DerivativeLowersVanishingWeight
 w159282	height_bound_tuple_and_products
 w159295	disc_eq_b6_sq_term_first
 w159300	dualCoordinate
@@ -4197,6 +4205,7 @@ w165375	uniformPrimeBound
 w165387	hBaseCentered
 w165391	good_bound_of_iterated_jump
 w165393	hMemS2
+w165400	weightedPointHeight_nonneg_weighted
 w165435	hLogCard2
 w165436	le_of_mul_le_sq_of_max
 w165454	gram_line_family_line_family
@@ -5205,6 +5214,7 @@ w180756	scaledWeight_add
 w180767	RadicalToMidpointSplitting
 w180821	hFifteenZ
 w180845	hBetaTLeG
+w180868	abs_coeff_le_binaryPolyCoeffL1Norm
 w180880	hLogHTLeAbsBLogX
 w180882	signed_smul_of_nonneg
 w180920	hA4
@@ -6036,6 +6046,7 @@ w193424	evaluationTuple
 w193431	restrict_renaming_injective
 w193455	hLogCardLe2
 w193457	no_bad_locus_iff_valid_choices
+w193466	AuxiliaryNonvanishingImplication
 w193470	tendsto_inner_div_lam_sq
 w193479	shiftOp_periodic
 w193516	isAut_one_add_ad_grade_two
@@ -6146,6 +6157,7 @@ w195268	bounded_mono2
 w195281	lambda_cubed_mul_J_isLittleO_J_pow
 w195284	exists_bounded_family_for_span
 w195297	stabilizer_proj_eq_of_indep
+w195305	binaryPolyLinearSubst_eq_aeval
 w195340	gramMatrix
 w195353	chart_cotangent_relations_holds
 w195365	normFormDegreeBound
@@ -6446,6 +6458,7 @@ w199668	tagged_aux_factor_bound
 w199692	IsFunctionField2
 w199699	hAESM
 w199715	datum3
+w199718	binaryPolyCoeffL1Norm_nonneg
 w199724	hjEq
 w199728	frameApproximationError
 w199735	ofL2_up_step

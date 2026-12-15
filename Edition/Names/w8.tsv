@@ -350,6 +350,7 @@ w805478	rel_graded_representative_eq_dim
 w805489	EulerProductFromWeightedSum
 w805526	phi_top
 w805536	hHE
+w805544	integerLogHeight_eq_zero_of_abs_le_one
 w805544	logHeight_eq_zero_of_abs_le_one
 w805551	is_convex_body_family_const_hull
 w805587	max_abs_root_le_prod_nonarch
@@ -1244,6 +1245,7 @@ w819103	gradedPiece_eq_zero
 w819115	integralCurve
 w819129	abs_disc_le_max_invariants
 w819135	exists_rat_stabilizerProj_approx
+w819138	exists_normalized_coprime_representation
 w819151	TorsionMatrixMaps
 w819175	hCNonneg
 w819199	ev_arithmeticAction_symm
@@ -1832,6 +1834,7 @@ w828089	hAuxGAtThreshold
 w828142	exists_mem_all_basicSets
 w828171	hIndepXT
 w828175	hSumMult
+w828195	eval_graphPoint_graphRelationPoly_eq_zero
 w828219	hLogQLeLogModulus
 w828297	binary_values_input
 w828377	oppositeCell
@@ -4038,6 +4041,7 @@ w860959	exists_basis_map_of_independent_mod_p
 w861004	field_add
 w861016	hKappaAux5
 w861019	exists_bounded_common_multiple
+w861022	coeff_rename_castSucc_single_two_eq_zero
 w861033	eval_shift_sub_mem_integer_subring
 w861041	TateNormalFormExists
 w861044	char_fun_dual_weighted_sum
@@ -4122,6 +4126,7 @@ w862293	isShiftStable_symPowMap
 w862310	hDegreeBound6
 w862319	hEncodingFinal
 w862327	log_condition_base_change
+w862348	binaryPolyCoeffL1Norm_pow_le
 w862361	generator_le_smul_partition
 w862380	ControlTemplate
 w862382	tupleGamma
@@ -5581,6 +5586,7 @@ w885079	hVanishingAux
 w885135	generated_closure_mono
 w885143	BoxAdditivity
 w885144	exists_finite_support_generated
+w885156	dysonApproximationBound_of_homogeneousFormValueBound
 w885180	exists_joint_flat_rep_tail
 w885200	isogeny_criterion_large_prime
 w885203	volume_reindex

@@ -535,6 +535,7 @@ w607907	hLocal4
 w607915	hMatrixAux2
 w607942	hCSpec4
 w607947	hNZeroLeModulus
+w607951	abs_evalBinaryPoly_homogenizeIntPoly_le
 w607968	move_supported_step_eq
 w607982	hRPos
 w607985	atom_filtration
@@ -762,6 +763,7 @@ w611493	period_class_count_of_translate_bounds
 w611496	hRpowThousandLe
 w611502	ratio_height_le
 w611540	support_weight_le_lead
+w611548	map_intCast_binaryPolyLinearSubst
 w611565	instProbabilityIteratedSymmetricLaw
 w611570	agree_off_mix_rows
 w611589	coefInv
@@ -791,6 +793,7 @@ w611929	eventually_hasDerivAt_paramZ
 w611957	active_endpoint_count_le
 w611966	hAuxPowLeT
 w611988	le_join_left
+w611992	weightedDegree_eq_of_coeff_ne_zero
 w612017	frobComb_neg2
 w612022	hEq5
 w612032	hMuBound2
@@ -1657,6 +1660,7 @@ w624923	hLBound4
 w624926	div_coordinate_small
 w624951	heightSubmodule
 w624959	hThirtySixHundredLeT
+w624964	evalBinaryPoly_homogenizeIntPoly
 w624974	sample_correction_nonneg
 w625008	pairwise_disjoint_basis_supports
 w625031	hZPowLeT2
@@ -2237,6 +2241,7 @@ w633062	total_degree_specialise_le
 w633072	hMulEq
 w633087	inf_comap_bot_eq_bot_of_left_inv
 w633090	active_bool_bit_count_le
+w633102	MonomialBezoutIdentities
 w633110	hNOneBound
 w633118	hhOne
 w633121	insertion_pair_tensor_ne_zero
@@ -2350,6 +2355,7 @@ w634781	hTPowMulLe
 w634788	sum_join_defects_le_away
 w634792	sampleDegrees_le_six
 w634795	iteratedExt_succ_right
+w634796	graphRelationPoly_polynomialBound_of_isHomogeneous
 w634798	log_factorial_prod_le_two_val_mul
 w634823	hBetaTPowMono2
 w634888	hAnalytic
@@ -2384,6 +2390,7 @@ w635287	adicAbs
 w635288	hFirstCostNonneg
 w635289	mem_boundedStrip_bounds
 w635302	reciprocal_y_primitive_admissible
+w635352	constantBinaryDegreeVector
 w635371	sq_norm_nonneg2
 w635376	hThetaSqCube
 w635398	division_lead_index_apply
@@ -4307,6 +4314,7 @@ w664272	hPullbackS
 w664273	monomialSystem_totalDegree_le
 w664305	neg_chain_seq_convergent
 w664324	step_truncate
+w664334	exists_pow_dvd_evalBinaryPoly_zero_left
 w664351	profileMoment
 w664354	consequence_of_frobenius_result
 w664361	hPopNormLe
@@ -4909,6 +4917,7 @@ w673907	translated_comp_coordwise
 w673913	integral_growthProfile_eq_dimProfile
 w673919	half_support_integral_right_triangle
 w673922	frickeGaloisAction
+w673925	binaryPolyCoeffL1Norm_monomial_le
 w673986	hAngle
 w674005	hzSpec2
 w674029	isAscending_partner_iff_not
@@ -5806,6 +5815,7 @@ w687354	exists_off_support_linear_ne_zero
 w687362	subspaceLiftSum_add
 w687364	hLogTLeLogHT2
 w687376	frame_bound_of_signed_expansion
+w687377	weightedPointHeight_rpow_le_abs_evalBinaryPoly_zero_right
 w687390	harmonic_sum_log_bounds
 w687428	sizeParams
 w687432	exists_certificate_large_prime
@@ -6158,6 +6168,7 @@ w693109	inner_toFiltration_cell
 w693110	le_chart_tensor_of_eval_le
 w693125	exists_digit_sum_mul_carry
 w693142	hPushforward
+w693146	computable_polynomialRothConstantFromSelection
 w693150	hFPrimeBoundROne
 w693151	derive_point_relation
 w693152	hqPrimeLower
@@ -6302,6 +6313,7 @@ w695094	hNatDeg3
 w695095	hWeylOne
 w695096	G5
 w695117	hUnipotentExpansion
+w695118	abs_coeff_rename_castSucc_le_binaryPolyCoeffL1Norm
 w695135	zero_up_eq_transfer_first_line
 w695144	explicitZeroPeriodicityProof
 w695145	huPos2

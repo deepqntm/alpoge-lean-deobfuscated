@@ -70,6 +70,7 @@ w201310	projective_level_three_bound
 w201317	integral_fixedMultiplicityTensor
 w201348	localBasisElement
 w201351	hFiveLeQ
+w201382	linearSubstVectorRat
 w201386	piSub_le_iff
 w201443	potential_compose_le
 w201451	hValX
@@ -1008,6 +1009,7 @@ w216444	truncatedXSize_eq_one_of_one_le
 w216455	specializesTo_baseChange
 w216459	baseMargin_mul_240_le_stageScale
 w216461	log_two_succ_eq_ite
+w216461	nat_log_two_succ_eq_ite
 w216465	hScaledK
 w216472	coord_down_add_pair_up
 w216495	restrict_extension
@@ -1420,6 +1422,7 @@ w222261	val_step_eq_of_tendsto
 w222264	hDimEq2
 w222305	degree_bound_is_uniform
 w222326	cone_dist_sq_eq_gram
+w222354	BinomialTailScalingBound
 w222364	grid_corner_numeric_bounds
 w222370	exists_dual_rank
 w222375	hKNhNonneg
@@ -2018,6 +2021,7 @@ w231406	combined_log_det_ne_zero
 w231428	grid_scale_monotone
 w231445	hScaledLogTwo
 w231464	bounded_zero
+w231487	abs_fst_le_weightedPointHeight_pow
 w231502	hUThirtyLe
 w231511	hUpperU
 w231529	bounded_div_step
@@ -2051,6 +2055,7 @@ w231984	tendsto_rankNumerator_div
 w232019	mem_binaryLabelSet_iff
 w232030	hValidT
 w232054	eigen_mapFilt_iff
+w232079	binaryPolyCoeffL1Norm_one_le
 w232100	second_conclusion
 w232134	index_inf_mul_index_sup
 w232135	localIndexAt_prime
@@ -2675,6 +2680,7 @@ w241389	exists_exp_pos_nat_of_one_lt
 w241420	exists_small_parametrization_degree
 w241435	explicit_ratio_height_bound
 w241438	hIndicator3
+w241449	squarefree_map_rat_homogenizeIntPoly
 w241452	mem_period_points_zero_iff
 w241455	zPrime_eq_of_isOpposite
 w241465	hUpAtomCount
@@ -4206,6 +4212,7 @@ w264588	combined_count_lower_bound
 w264609	hNOneLeMulThetaPow
 w264636	hScaleSixty
 w264657	level_constants_algebraic_bound
+w264667	liouville_lower_bound_abs_sub
 w264668	null_monotone2
 w264680	sqrt_le_of_le_sq
 w264684	is_unit_val_sub_of_ne
@@ -4506,6 +4513,7 @@ w269080	hLogQTLower
 w269093	dual_foundation_triple
 w269095	TorsionUniformization
 w269138	integerLogHeight_eq_log_abs
+w269138	integerLogHeight_eq_log_abs_of_ne_zero
 w269166	coefficientsOver
 w269167	hSizeHyp
 w269173	hMFBound
@@ -5146,6 +5154,7 @@ w278565	hGKey
 w278568	bounded_add
 w278581	genericWitt_degreeBound
 w278634	adapted_rat_cast
+w278640	log_height_bound_transfer
 w278660	gens
 w278680	xRep_map_of_ne_zero
 w278707	pairProduct_reduction_main
@@ -5443,6 +5452,7 @@ w283281	filtered_adjoin_eq_top
 w283286	degree_sub_mul_val_le_envelope
 w283297	hGFifthScaledLe
 w283306	hLogFiveLe
+w283333	ChernoffRothParametersExist
 w283366	hRoutingSq
 w283371	C_three_mul_v_zero_le_v
 w283389	padBoxes_apply_embedding
@@ -6077,6 +6087,7 @@ w292934	automorphy_factor_mul_smul_ne_zero
 w292938	hInnerBCSubBound
 w292939	sub_projection_mem_opposite_next
 w292944	hQOneNotDvd
+w292945	binaryPolyCoeffL1Norm_linearSubst_le
 w292993	ForAllProductCoordinates
 w293002	box_smul_same
 w293003	hxOmega
@@ -6202,6 +6213,7 @@ w295165	BoundedModelOverRatioField
 w295166	hRight
 w295186	q_column_scale_invariant
 w295201	powerful_value_finite_of_bound
+w295227	vanishingWeightIdeal
 w295253	torsion_order_le_of_bounded_height
 w295301	tiltedFiltration_monotone
 w295312	hExtendedNondeg

@@ -818,6 +818,7 @@ w312668	importedTypeIV
 w312697	hNormSqBound3
 w312707	derivA
 w312722	admissible_constant_translate
+w312723	abs_eval_sub_eval_le_lipschitz
 w312727	neg_choose_succ_eq_add
 w312752	hSixLe
 w312777	coeff_poly_of_bounded_coeffs
@@ -1080,6 +1081,7 @@ w316265	GeometricPoints
 w316282	lD_nonneg
 w316344	hFourMul
 w316349	sum_packed_products_eq_masked_sum
+w316350	evalBinaryPoly_linearSubst
 w316358	frobIter_eq_map_pow
 w316364	hCZeroPos2
 w316384	small_point_count_proof
@@ -1460,6 +1462,7 @@ w322277	triple_form_eq_fin_sum
 w322294	projectiveNumerator
 w322309	hGAddLeIterTwo
 w322316	sq_norm_zero
+w322328	integerLogHeight_le_mul_log_of_abs_le_pow
 w322330	single_boundary_regular_of_isLogOn
 w322333	hom_at
 w322377	derivative_mem_certificateSpace
@@ -1544,6 +1547,7 @@ w323627	rescaleSubmodule
 w323658	hApprox17
 w323688	hDerivYC
 w323728	norm_le_one_add_rpow_three_halves
+w323738	homogenizeIntPoly_eq_sum_monomial
 w323743	SizeParams
 w323766	range_preservers_of_no_exact_forms
 w323774	hBoxAdd
@@ -1681,6 +1685,7 @@ w325845	hQPrime
 w325898	growthRate_mono
 w325906	automorphism_eq_pow_on_algebraic
 w325910	hOffRange
+w325914	eval_graphPoint_rothCoordinateMonomials_succ
 w325923	is_extremal_of_geometric_values
 w325942	hLeftFamily
 w325968	truncate_arithmeticAction_congr
@@ -2009,6 +2014,7 @@ w330916	mem_scaled_weight_filtration_iff
 w330917	stack_map_eq_combine
 w330941	hBasePos2
 w330943	jets_constOfFiniteRange
+w330974	eval_graphPoint_rothCoordinateMonomials_zero
 w331012	hEpsDiagLower
 w331018	regular_aeval_value
 w331067	coeffSlice_coeff
@@ -3267,6 +3273,7 @@ w350034	hAuxDG
 w350035	hGCIndep
 w350047	hRestrictEq
 w350050	hSucc2
+w350084	abs_snd_le_weightedPointHeight_pow
 w350101	dist_comb_sq
 w350113	ev_spec_map_from_spec
 w350126	finrank_value_span
@@ -4549,6 +4556,7 @@ w369029	hVariationBound
 w369032	sparseDigitRadicalExponent
 w369059	hFH2
 w369078	tendsto_translated_box_error_zero
+w369099	rothCoordinateMonomials_polynomialBound
 w369114	hEvalNeZero
 w369134	eval_smul_eq_sum_homogeneous
 w369139	hGPrimeNonneg
@@ -4620,6 +4628,7 @@ w370180	supportFiltration_shift
 w370206	kappa11_below
 w370224	is_unit_iff_one_le_finite_place
 w370229	hLim2
+w370235	GoodReductionDiscriminantBound
 w370254	approx_of_family_disagreement
 w370283	sym_smul_left
 w370286	hCovPos
@@ -5055,6 +5064,7 @@ w376406	derivation_mem_of_mem_adjoin
 w376419	exists_flat_digit_support_cone
 w376445	aeval_cons_one_X
 w376482	exact_pow_dvd_unit_mul_pow
+w376483	WittLinearFactorizationExists
 w376487	coeffHeight_map_le
 w376492	fourVertexEvaluation
 w376495	hAuxBF
@@ -5261,6 +5271,7 @@ w379508	vanishes_on_cone_mul_iff_factor
 w379518	box_smul_box_smul_same
 w379520	integrableOn_mul_exp_neg
 w379524	final_base_consequence
+w379542	adjugateSubstVectorRat
 w379552	monomial_sum_coeff_eq_self2
 w379553	coefficient_tensor_apply
 w379555	graph_equivariant_under_action
@@ -5942,6 +5953,7 @@ w390125	doubleBlock
 w390139	hInfThetaLower
 w390182	stabilizer_proj_supported_on
 w390190	embeddingDomainCorrespondence
+w390192	rothParametersExist_of_chernoff
 w390194	ProjectiveGeneratorChange
 w390196	hPeriodDvd
 w390198	hSumLe5

@@ -1727,6 +1727,7 @@ v847335	of_integral2
 v847465	constraintOp
 v847551	batched_box_rep_of_zero
 v847862	twice_last_radius_le_twice_total
+v848100	abs_pow_sub_pow_le_2
 v849161	generic_point_ext
 v850030	of_finite_step_set
 v850939	EllipticCurves

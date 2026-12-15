@@ -410,6 +410,7 @@ w405996	hTailDef
 w406013	quotient_sup_of_le
 w406050	paramZ_eq_of_ne_zero
 w406075	preperiodic_reduction_bound
+w406082	integerLogHeight_le_log_of_abs_le
 w406083	index_weight_add_weights
 w406111	hPairBDLoc
 w406116	exists_padicInt_pow_div_factorial
@@ -1211,6 +1212,7 @@ w418185	coord_dependsOn_of_mem
 w418186	hDeltaMul2
 w418199	hZLow
 w418208	importedMixedShimuraZilberPink
+w418231	binaryPolyCoeffL1Norm_C_mul_le
 w418246	BoundedLiftCountLowerBound
 w418248	sum_dims_and_increments_eq_card
 w418250	hOneLePow40
@@ -1276,6 +1278,7 @@ w419236	nat_abs_sum_lt_of_prime_scaling
 w419275	specialCurve_disc_ne_zero
 w419276	mem_homogeneous_of_weighted
 w419292	one_lt_padic_norm_of_add_quadratic
+w419294	wittEvalBinaryForm
 w419313	carryTerm_mem_subring
 w419325	localHeight_sigmaTensor
 w419344	splitting_digitVectorSum
@@ -1303,6 +1306,7 @@ w419758	scaledCoord_coarsen_bounds
 w419764	FormRepresentationCompactness
 w419786	hOneLeQOne
 w419799	weightFiltration_mono
+w419824	squarefreeHomogeneousForm_linearSubst_of_unimodular
 w419854	inv_smul_mem_torsion_mul
 w419903	baseVariables
 w419932	false_of_independent_specialisation
@@ -1443,6 +1447,7 @@ w421998	shiftedBase_zero
 w422001	quotientAction_eq_zero_of_range_le
 w422012	equalityExponent_triple
 w422021	coeff_monomial_mul_word_polynomial
+w422030	binaryFinSuccEquiv_C_mul_X_pow_mul_X_pow
 w422045	progression_product_le_pow
 w422046	abs_duplication_numerator_eq_fourth
 w422062	half_S_sq_le_norm_shifted_sq
@@ -1477,6 +1482,7 @@ w422443	eventually_shifted_lift_mod_approx
 w422450	dist_geodesic_sq_le2
 w422464	filtered_shifted_shiftedTeich
 w422486	rootCount_algClosure_eq_complex2
+w422515	evalBinaryPoly_homogenizeIntPoly_eq_pow_mul_eval
 w422524	eq_zero_of_mul_natCast_not_dvd
 w422537	symmetric_prepend_digit
 w422541	isIntegral_of_poleOrderLe
@@ -2626,6 +2632,7 @@ w440275	lie_slices_and_action_compatibility
 w440293	normalized_average_distance
 w440303	hInvMLeOne
 w440324	quotientEmbed_sup
+w440354	map_rat_homogenizeIntPoly
 w440361	two_le_scalar_relIndex_stabilizer
 w440379	nondegenerate_update_unimodular
 w440388	hTwoPowLt
@@ -3251,6 +3258,7 @@ w450371	geometric_torsion_of_uniformization
 w450383	hDerivAux4
 w450404	PadicPrimeIdeal
 w450458	hYAApprox
+w450468	binaryPolyCoeffL1Norm_nonneg_weighted
 w450505	hLogYBound
 w450511	height_invariant_under_extension
 w450555	ex_mixed_matrix_block_le
@@ -4338,6 +4346,7 @@ w466872	hSide
 w466886	tendsto_rescaled_dist_zero
 w466938	hIndepZXPrime
 w466947	heightThreshold2
+w466948	ProductVanishingTransfer
 w466962	hNDoublePrimeLeSq
 w466980	hShearZNondeg
 w466987	hLogKNNonneg
@@ -4513,6 +4522,7 @@ w469789	valuation_eval_eq_pow_multiplicity
 w469849	hgEq2
 w469853	hLogXSixLeXSix
 w469865	hDistLe5
+w469918	integerLogHeight_mul_le_add
 w469933	exists_common_poly_denominator
 w469939	val_binary_term_code
 w469962	two_dvd_a1_of_two_dvd_b2
@@ -4695,6 +4705,7 @@ w472839	hRankEstimate
 w472848	extendEndo_apply
 w472858	hIntegerStep
 w472863	exists_frame_approx_of_density
+w472870	binaryPolyCoeffL1Norm_add_le
 w472884	role_survival_dependency_bound
 w472889	hNondegEZero
 w472892	idx7

@@ -251,6 +251,7 @@ w503628	special_curve_reduction_of_inputs
 w503663	hLogP5
 w503664	shiftOverlap_sub_le
 w503673	gram_factorization_of_sq_le_mul
+w503708	one_le_binaryPolyCoeffL1Norm_of_ne_zero_subst
 w503721	le_box_right
 w503726	embeddings_eq_of_contraction
 w503740	weightAtMost_pair_of_singletons
@@ -339,6 +340,7 @@ w504999	hyAddExtendCentered
 w505019	homogenizeWitt_add
 w505035	hAuxNonneg3
 w505047	hTwoJ
+w505077	binaryPolyLinearSubst
 w505103	walshMatrix_eq_bool_sign
 w505118	hDisjointSwap
 w505122	hAddPairA
@@ -1148,6 +1150,7 @@ w517777	hCEq
 w517804	inner_superlevel_closed_convex
 w517820	hResidue
 w517855	matrix_pair_single_reaches_pair
+w517891	liouvilleContradiction_of_dominantCoordinate
 w517908	hPowHundredSplit
 w517952	combination_restrict
 w517965	symPow_action_slice
@@ -1278,6 +1281,7 @@ w519717	tsum_log_weighted_add_le
 w519718	hLogOneAddThetaNonneg
 w519740	matrix_ex_eq_of_mutual_comparison
 w519749	sourceSectorPacking
+w519757	computable_polynomialRothIndexBound
 w519761	commute_or_neg_entry_relations
 w519805	transvectionElem
 w519821	integrable_norm_sq_distribution
@@ -1531,6 +1535,7 @@ w523438	existsUnique_formal_implicit_solution
 w523453	norm_log_convex
 w523517	remaining_factor_congr
 w523526	finite_list_nonzero_order_places
+w523552	MonomialPowerEvalNonvanishing
 w523578	HasSingularReductionCoords
 w523584	even_pow_tangent_le
 w523586	norm_sq_le_and_excess_eq_zero
@@ -1922,6 +1927,7 @@ w529077	TwistedPowerPairFiniteness
 w529099	renamed_rep_of_frame_agreement
 w529102	eq_sum_block_entries
 w529143	resultant_l1Norm_le
+w529157	abs_root_le_univariateCoeffL1Norm
 w529160	zEq
 w529181	exists_system_for_sizes
 w529191	zero_ratio
@@ -2973,6 +2979,7 @@ w545492	clear_ideal_span_denominators
 w545560	hTLeTFourth
 w545562	scaled_lambda_mul
 w545595	withInverses
+w545600	wittLinearForm
 w545620	weighted_norm_product_bound
 w545655	jetIntersectionDim
 w545664	sum_rank_steps_eq
@@ -3166,6 +3173,7 @@ w548478	hPowLeG
 w548484	tendsto_rampSum
 w548485	hCeBound
 w548492	finLogNormSum2
+w548495	PolynomialRothConstantComputable
 w548497	hasSquareGadget
 w548518	one_le_atomCount
 w548543	shift_eq_of_le_partition
@@ -3305,6 +3313,7 @@ w550579	encoded_stage_eq_iff
 w550608	hUnderLK
 w550632	hSupEq2
 w550674	exists_hermitian_kernel_const
+w550688	exists_pow_dvd_evalBinaryPoly_zero_right
 w550701	incidenceValues
 w550723	hPointMem2
 w550728	hEvZero
@@ -3482,6 +3491,7 @@ w553156	eventually_J_mul_pow_le_exp
 w553157	extended_count_bound_iff
 w553196	tau_mul_add_tau_kernel
 w553202	testFamilyEstimate
+w553206	primrec_nat_log_two
 w553258	specialized_skolem_bound_valid
 w553260	ReductionChangeImplication
 w553300	hLimit
@@ -4529,6 +4539,7 @@ w569122	PointedHeight2
 w569137	ApproxGradedLift
 w569152	hPreAdd
 w569163	hTH
+w569179	linearSubstVector
 w569194	card_le_of_mem_saturation
 w569206	lift_inf2
 w569207	hPartitionPolar
@@ -5106,6 +5117,7 @@ w578182	hCommutant
 w578187	prod_even_le_range
 w578193	map_aeval_monomial_sum_vars
 w578199	hOneLe
+w578213	binaryPolyCoeffL1Norm_mul_le
 w578240	defect_entropy_bound_iff_imported
 w578253	level_set_sigma_tensor
 w578261	hHundredLeK2
@@ -5531,6 +5543,7 @@ w584887	compatible_iff_inner_add_eq_zero
 w584905	zeta_mem_cyclotomic_subring
 w584919	coeff_matrix_sum
 w584924	hC3NuLe
+w584942	weightedPointHeight_rpow_le_abs_evalBinaryPoly_zero_left
 w584948	coeffSlice
 w584954	hYPrimeSpec
 w584978	PointCountStep
@@ -5922,6 +5935,7 @@ w590834	mahler_measure_map_pow
 w590836	extendedDegree_box_le
 w590838	DiagonalCoefficientSums
 w590843	le_truncation_level
+w590847	homogeneousFormValueBound_mono
 w590876	hIndepXI
 w590886	iteration_size_upper_bound
 w590892	subgradient_sum_left
@@ -6372,6 +6386,7 @@ w597670	scale_column_sum_eq
 w597694	sieve_condition_of_coprime_scale
 w597710	spanLines
 w597716	map_clearDenominators
+w597723	wittGraphRelationFamily
 w597734	hDerivAux5
 w597749	hOneLeCubeMulR
 w597764	tendsto_finsetSum_zero
@@ -6438,6 +6453,7 @@ w598711	hPhiZCentered
 w598723	hSumBV
 w598726	hProductLeS
 w598755	finrank_inf_comap_of_inverse
+w598757	binaryPolyCoeffL1Norm_prod_le
 w598779	intRestricts_int_smul
 w598796	EncodedState
 w598821	sum_shared_values_eq_edge_indicator

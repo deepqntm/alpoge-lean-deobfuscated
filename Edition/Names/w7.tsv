@@ -1779,6 +1779,7 @@ w729090	hQnLog
 w729094	AbsPowBound
 w729097	hSqrtTLe
 w729139	hNG
+w729142	eval_map_real_eq_sum_support
 w729154	retract_eq_of_sub_mem
 w729159	growthRate_const
 w729170	hUniformEstimate
@@ -1913,6 +1914,7 @@ w730889	hEllLower2
 w730890	hEEq
 w730902	SiegelDataPowers
 w730937	hQqLower
+w731015	rothParametersExist_of_exponential
 w731027	hEachValid
 w731038	weight_families_invariant
 w731044	small_unit_mono
@@ -2343,6 +2345,7 @@ w737851	hCoeffZero4
 w737902	addition_law_pairing_mem_V_two
 w737912	exists_grading_extension_of_complements
 w737917	stab_funCalc
+w737927	squarefreeHomogeneousForm_ne_zero
 w737929	eq_zero_value_of_unit_invariant
 w737976	hOBound2
 w737985	scale_le_J
@@ -2571,6 +2574,7 @@ w741628	one_var_elimination_bound
 w741632	threePointFun
 w741643	pairing_support_independent
 w741651	hPtBound
+w741659	eval_aeval_binary
 w741668	aeval_monomial_fin_two
 w741669	exists_larger_admissible_scale
 w741680	exists_inverse_pow_mod_monic
@@ -2586,6 +2590,7 @@ w741821	firstScale
 w741851	shifted_auxiliary_fiber_sum_bound
 w741875	hGnLeT
 w741879	value_eq_sum_chart_derivatives
+w741881	polynomialRothConstantComputable_holds
 w741882	exists_finite_transcendence_basis
 w741909	hMeasAbove
 w741925	stageConst_bounds
@@ -4176,6 +4181,7 @@ w766658	hasBoundedOriginDistance
 w766677	hTwoSFactC3SumLe
 w766684	zero_weight_admissible
 w766711	hSizeBound7
+w766725	binaryFinSuccEquiv
 w766761	localGroupLawEstimate
 w766765	logDiscPerDegree
 w766777	hQxMulTPowLeQ
@@ -5526,6 +5532,7 @@ w787498	cast_matrix_intertwines_ad
 w787502	gram_finiteBlock_of_le
 w787507	compat_dim_and_scale_bounds
 w787509	sq_mul_log_le_scale
+w787516	totalDegree_le_of_isWeightedHomogeneous
 w787537	ht_map_of_disc_ne_zero
 w787545	determined_of_mem_subFamily
 w787560	hErrorNonneg8
@@ -6222,6 +6229,7 @@ w797788	extendedDegree_eq_ofReal_integral2
 w797800	hPrimeIdealEq
 w797818	hEqLower
 w797830	branchSpace_one
+w797842	homogenizeIntPoly_isHomogeneous
 w797849	hInvPow14LeOne
 w797853	pairing_input
 w797860	hStepAux13
@@ -6271,6 +6279,7 @@ w798465	coprime_of_bezout_X_pow
 w798481	ExplicitBoundsAndTwoVarietyInputs
 w798489	hWittCoordSpec
 w798537	coordinate_mul_eqv_append
+w798538	AuxiliaryPolynomialChernoffCriterion
 w798550	hDLeT
 w798568	hConstEq2
 w798570	type_iii_three_pow_seven_not_dvd_delta
@@ -6326,6 +6335,7 @@ w799235	support_comap_eq_preimage
 w799237	pullback_fst_ker_le_map_ideal
 w799245	prob_approx_ne_le
 w799273	asymptotic_cost_le
+w799280	GraphRelationReductionLemma
 w799306	hDOneEq
 w799314	hFactBound
 w799316	exists_tensorPow_add_expansion

@@ -643,6 +643,7 @@ w909590	eventually_coord_eq_zero
 w909596	sum_tagged_factor_vertex_branch
 w909609	PadicDecompBound
 w909624	polynomialCertificateDegreeBound
+w909631	binaryPolyCoeffL1Norm_homogenizeIntPoly
 w909644	mahler_measure_le_of_coeff_bound
 w909655	hOpenW
 w909659	power_basis_form_weighted_homogeneous
@@ -1925,6 +1926,7 @@ w929397	gradingOf_cancels
 w929421	hScaleTail
 w929445	computable_bound_of_computable_c
 w929462	real_part_im_sq_eq
+w929465	exists_unit_sign_mul_abs_eq
 w929493	hOneLeKReal
 w929535	translatedSubPoly
 w929565	hSlopeStep
@@ -3014,6 +3016,7 @@ w946107	weightedValue_min_degree_le
 w946113	pderiv_sum_X_pow_succ
 w946117	matrix_result_of_parameter
 w946128	hSLeS5
+w946152	homogenizeIntPoly
 w946163	single_t_atom_valid
 w946169	hxPowPos2
 w946175	hGPowLeLambda
@@ -3427,6 +3430,7 @@ w952557	hThetaPowMulB
 w952561	alpha2
 w952603	special_model_series_approximation
 w952618	hPsi3
+w952621	restrictedRangeImpliesFullBound_holds
 w952632	combinedKBound
 w952641	finsetBoxSum_range
 w952649	abc_implies_large_pow_minus_one_fac
@@ -3563,6 +3567,7 @@ w954968	hLe1
 w954978	ProductCorrespondenceClosedOverField
 w954979	exists_ab_presentation_eq_period
 w955000	bound4
+w955009	auxiliaryConstructionImpliesWeightedBound_holds
 w955022	FiberConditionOfNoLift
 w955033	exists_dual_projection
 w955043	hFrobFix
@@ -3625,6 +3630,7 @@ w956022	eq_zero_of_specialises_zero
 w956037	memLp_two_dual
 w956041	exists_integral_multiple2
 w956047	hDvd8
+w956053	ExponentialRothParametersExist
 w956060	hNdInj3
 w956066	local_expansion_cleared_exp_coeff
 w956071	maximal_components_count_le
@@ -4165,6 +4171,7 @@ w964202	hyTwoComparison
 w964209	BoundedTorsionCoordinates
 w964211	TransformedPairBoundReduction
 w964251	partialTransfer_add_single
+w964252	AuxiliaryPolynomialExponentialCriterion
 w964258	hStepAux9
 w964269	primrec_parameter_height_bound
 w964279	hRelEq3
@@ -5150,6 +5157,7 @@ w979751	projective_estimate_of_slope
 w979757	exists_tensorPow_mul_add_split
 w979769	log_abs_eq_neg_order_mul_log_norm
 w979793	frobeniusAlgHom2
+w979820	squarefree_map_of_inverse_ringHoms
 w979834	range_le_iSup_successive_diff
 w979853	conductor_variable_change_invariant
 w979880	hUNondeg3

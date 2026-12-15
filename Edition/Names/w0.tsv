@@ -1959,6 +1959,7 @@ w029883	height_bound_of_duplication_estimates
 w029887	embedCopy_eq_rename
 w029889	lang_vojta_to_bombieri_lang
 w029918	degree_reindex
+w029926	DerivativeIdealContainsBinaryForm
 w029927	map_stack_blockDiagonal
 w029942	strip_density_scaled_lower
 w029952	BoundedModelOfDifferentialModel
@@ -3624,6 +3625,7 @@ w055827	hOneLeS7
 w055830	exists_maximal_ideal_containing_aeval
 w055835	exists_three_point_weight_split
 w055867	hfPrimeLe
+w055882	AuxiliaryParameterConditions
 w055887	integrable_shifted_step_sub
 w055889	exists_down_add_carry
 w055908	size_root_pos
@@ -4223,6 +4225,7 @@ w064955	hSqLeCube
 w064986	tendsto_integral_jointMeasure
 w065003	minimal_model_common_scale_bound
 w065005	support_in_zero_iff_eq_zero
+w065011	totalDegree_graphRelationPoly_le_of_isWeightedHomogeneous
 w065023	hThreeLe3
 w065034	hJRel
 w065041	hRLower
@@ -4512,6 +4515,7 @@ w069559	computable_companion_sequence_bound
 w069564	im_smul_le_max_im_inv
 w069565	hShiftBound
 w069606	hAlphaZeroFrom
+w069626	evalBinaryPoly_homogenizeIntPoly_ne_zero
 w069632	integratedDegree_zero
 w069638	mem_vanishing_set_iff
 w069654	hCw
@@ -6022,6 +6026,7 @@ w093067	TamagawaDivisorBound
 w093081	constantFamily2
 w093123	hPairAction
 w093142	radical_power_at_one_fiftieth
+w093158	homogeneousBoundImpliesDyson_holds
 w093181	ComputableCoprimeFormValueBound
 w093183	restrict_eq_of_embed_eq
 w093199	matrix_pair_ex_reindex
@@ -6143,6 +6148,7 @@ w094968	stageVariables
 w094988	aeval_ofPowerSeries
 w095020	padic_val_three_1728
 w095021	quotient_map_of_le
+w095030	binaryPolyCoeffL1Norm_eq_sum_of_support_subset
 w095045	sum_bihomComponents_eq
 w095053	convolveMatrix_symPow_intertwine
 w095070	hPrimeCase
