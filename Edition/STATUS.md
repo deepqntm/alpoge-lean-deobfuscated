@@ -31,9 +31,9 @@ A statement split across several projects needs every part. Follow a statement l
 | [EffectiveMordellSharp · A](../Guides/EffectiveMordellSharp.md) | project-03 | 2,095 / 2,963 | In progress |
 | [EffectiveMordellSharp · B](../Guides/EffectiveMordellSharp.md) | project-06 | 2,098 / 4,263 | In progress |
 | [EffectiveRidout](../Guides/EffectiveRidout.md) | project-03 | 2,095 / 3,003 | In progress |
-| [EffectiveRoth](../Guides/EffectiveRoth.md) | project-11 | 2,531 / 2,564 | In progress |
+| [EffectiveRoth](../Guides/EffectiveRoth.md) | project-11 | 2,547 / 2,564 | In progress |
 | [EffectiveShafarevich](../Guides/EffectiveShafarevich.md) | project-02 | 2,066 / 3,268 | In progress |
-| [EffectiveSubspace](../Guides/EffectiveSubspace.md) | project-11 | 2,520 / 2,716 | In progress |
+| [EffectiveSubspace](../Guides/EffectiveSubspace.md) | project-11 | 2,521 / 2,716 | In progress |
 | [ErdosSzemeredi](../Guides/ErdosSzemeredi.md) | project-03 | 2,100 / 3,736 | In progress |
 | [ExtendedRiemannHypothesis · B](../Guides/ERH.md) | project-zeros | 6 / 3,707 | In progress |
 | [FourTermEquation · A](../Guides/FourTermEquation.md) | project-12 | 2,069 / 3,282 | In progress |
@@ -84,11 +84,11 @@ Here each project path counts once, including unchanged statement files.
 | project-08 | 2,110 | 4,667 | 45.21% |
 | project-09 | 2,069 | 4,236 | 48.84% |
 | project-10 | 2,105 | 4,077 | 51.63% |
-| project-11 | 2,538 | 3,435 | 73.89% |
+| project-11 | 2,554 | 3,435 | 74.35% |
 | project-12 | 2,069 | 3,283 | 63.02% |
 | project-13 | 2,072 | 3,176 | 65.24% |
 | project-zeros | 8 | 6,525 | 0.12% |
 | project-zilber-pink | 39 | 12,611 | 0.31% |
-| **All** | **28,037** | **100,481** | **27.90%** |
+| **All** | **28,053** | **100,481** | **27.92%** |
 
 [How the library works](README.md) · [Teaching drafts and contribution opportunities](../PROGRESS.md)

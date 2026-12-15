@@ -661,6 +661,7 @@ v335278	LocalFactors
 v337094	sum_product2
 v337716	permutationTags
 v338238	recoverRatioCoset
+v338785	bezoutConstMul
 v338785	const_mul3
 v339440	abs_nat_cast_le
 v339629	seriesTerm
@@ -1239,6 +1240,7 @@ v626171	eval_eq_bounded_coeff_sum
 v626692	adjoinRoot_of_injective
 v627375	mul_apply_of_eq
 v627964	norm_eq_zero_iff2
+v628151	wittVector_isAdicComplete
 v629363	prod_pow2
 v629571	eq_zero_of_mul_vec_eq_zero
 v629579	exists_low_rank_identity_split
@@ -1315,6 +1317,7 @@ v663616	shearedGrading
 v663963	comap2
 v665085	PaddedRefines
 v665522	segmentProfile
+v665726	bezoutZero
 v665726	topPath
 v665907	PolynomialBound
 v666559	stack_tensor_ne_zero

@@ -2389,6 +2389,7 @@ w936078	exists_filtration_model
 w936095	fricke_function_zero_vector
 w936140	sum_four_eq_sum_cut_internal
 w936142	gram_symmetric_translate
+w936160	vanishingWeightIdeal_congr_coeff
 w936182	mem_gradedPiece_iff
 w936184	map_val_le_shift_sup_error
 w936188	derivation_aeval_sum
@@ -3722,6 +3723,7 @@ w957419	tensor_mono
 w957423	gram_map_eq_of_cancellation
 w957445	finrank_adjoin_finset_le_pow
 w957464	nonsingular_galois_comp_out
+w957474	indexWeight_single_coordIndex
 w957480	sumAlgEquiv_monomial
 w957481	analytic_at_of_weak_separate_diff
 w957490	rel_eq_add_rel_inf
@@ -3796,6 +3798,7 @@ w958486	hbInjective
 w958493	liftCandidate_superset_eq
 w958520	val_eq_zero_of_const_one
 w958546	valid_codes_and_selection_iff
+w958552	rothTypeBound_of_largeHeight_lower_bound
 w958563	isOpposite_map_F_H
 w958609	hQZeroSpec3
 w958638	period_lattice_fundamental_domain
@@ -4021,6 +4024,7 @@ w962155	EdgeDimensionBound
 w962158	Lower2
 w962180	hProd5
 w962213	pTorsion_basis_of_card_sq
+w962240	vanishingWeightIdeal_mul_le_add
 w962265	instIsGalois
 w962297	homogenizeWitt_lift_rename
 w962305	ConductorFromLargePrimeExponents
@@ -4777,6 +4781,7 @@ w974081	second_deriv_const_mul_sq
 w974096	trimProfile
 w974147	hDistinctSumGt
 w974173	hRhoBound3
+w974186	isWeightedHomogeneous_rename_wittPolynomial
 w974196	hIndepPair9
 w974207	integrable_jetProfile_sub
 w974209	hom_ext_of_torsion_agree
@@ -6370,6 +6375,7 @@ w998758	affine_eval_matrix_mul
 w998768	ValuativeCertificate
 w998777	prime_pow_le_succ
 w998780	discriminant_pow_le_torsion_product
+w998783	det_isWeightedHomogeneous_of_entries
 w998797	hZProdBound
 w998827	hRamificationK
 w998862	alphaScaledLeftInverse_mul_shiftMatrix

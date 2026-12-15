@@ -1085,6 +1085,7 @@ w416296	blockSum_eq_sup_map
 w416304	aeval_image_le_of_pow_image_le
 w416322	hStepAux3
 w416330	cubicDisc2
+w416331	monomial_fin_two_eq_C_mul_X_pow
 w416334	box_rearrange_generators
 w416336	exists_generator_in_valuation_ring
 w416359	hTauNeZero
@@ -1861,6 +1862,7 @@ w428727	lattice_index_annihilation
 w428762	projective_grams_zero_of_disjoint
 w428773	pivot_condition_holds
 w428800	hLogTwoPowLe
+w428813	binaryHomog_eval_one_zero
 w428842	hZeroCase2
 w428859	support_neg_eq_shift_pi
 w428862	exists_stabilizer_galois_action
@@ -2154,6 +2156,7 @@ w433051	negFirstPeriod
 w433060	hCenter
 w433074	sequential_bound_tensor_pow
 w433083	planar_gaussian_pdf_near_eq_mul_exp
+w433093	monomial_bezoutRepresentable
 w433111	mem_weighted_jet_projection_iff
 w433115	hOmegaNormSq
 w433116	combined_hypotheses
@@ -4121,7 +4124,9 @@ w463410	stabilizerProj_shift_support_indep
 w463427	exists_unit_tuple_div_logJac_mem
 w463437	selected_point_fst
 w463442	block_sum_norm_le
+w463476	exponent_le_of_prime_pow_le
 w463476	le_of_pow_le_pow_nonzero
+w463479	isWeightedHomogeneous_C_pow_mul_pow
 w463518	exists_row_factorial_lower_bound
 w463521	most_primes_node_evaluation_dist_le
 w463550	hPairNondeg8
@@ -5579,6 +5584,7 @@ w486193	exceptional_j_prime_bound
 w486195	find_approximate_fixed_point
 w486197	hModifiedDecreasing
 w486200	coordinate_le_step_span
+w486204	wittMulSupportWithoutLead
 w486212	independent_average_dist_sq_le
 w486214	hQThreeLeBigQ
 w486243	abs_le_twice_cube
@@ -6018,6 +6024,7 @@ w492506	parameterTupleExistence
 w492519	finite_pole_or_near_places
 w492531	restrictFinitePlace
 w492558	AbelianVarietyProducts
+w492570	vanishingWeightIdeal_antitone
 w492572	hExponentPos
 w492574	HasLabelSymmetry
 w492576	block_diagonal_eq_kronecker_one
@@ -6198,6 +6205,7 @@ w495054	hNSqLe3
 w495055	mem_weightedCoeffFiltration
 w495069	normalizedEvaluation
 w495086	exists_lub_of_geometric
+w495099	weightedHomog_fin_one_eval_eq_coeff
 w495121	tendsto_finitePair_limit
 w495143	exists_binary_eval_near_hull_value
 w495150	augmented_rank_upper_block_eq

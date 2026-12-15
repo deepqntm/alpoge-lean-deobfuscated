@@ -7,6 +7,7 @@ w800084	degree_eq_card_mul_gram
 w800085	hGThirteenBound
 w800099	hCardHeightProductLe
 w800127	hSupport9
+w800136	transferMap_X_mem_exactWeight
 w800141	hScaledNuBound
 w800151	hDeg
 w800161	weight_shift_le_of_one_le
@@ -906,6 +907,7 @@ w813944	hBoxMem
 w813951	dim_sections_jump_le_localDefect
 w813958	j_eventually_ne
 w813991	hENuLeOne
+w813999	monomialBezoutIdentitiesProof
 w814000	val_eq_support_quotient_value
 w814017	eval_coeff_zero_congr
 w814019	hUpdatedPairIndepOutside
@@ -1565,6 +1567,7 @@ w823957	importedKappa20
 w824000	coordinate_restriction_nondegenerate
 w824006	hSplit
 w824009	abs_factor_coeff_le
+w824025	pow_mem_coeffVanishingSubgroup
 w824036	Ultraproduct
 w824046	ht_div_of_coprime
 w824084	geom_sum_le_two_mul
@@ -1751,6 +1754,7 @@ w826751	hReindexY
 w826790	hThreeKLeG
 w826808	hWRIndepX
 w826812	SchemeFunctionalExtension
+w826833	ev_integerWittPoint_wittVariables_coeff_zero
 w826852	measurable_clippedFloor
 w826864	frobeniusPointReduction_nonempty
 w826875	rec_estimate_mono
@@ -1898,6 +1902,7 @@ w829334	ChernoffImpliesRothApproximation
 w829350	base_add_tail_boxSum_eq_partition
 w829382	combination_split_singleLevel
 w829384	hInd3
+w829390	one_mem_vanishingWeightIdeal_of_nonpos
 w829400	negative_weight_lower_bound
 w829408	norm_sq_integral_mono
 w829441	auxVar
@@ -2293,6 +2298,7 @@ w835393	hThetaPowDecay
 w835395	hYSuccLeP
 w835421	uniform_estimate_of_auxiliary_input
 w835452	hKBound2
+w835477	mem_pIdealPow_smul_top_iff
 w835481	sublevel_bound_of_hypotheses
 w835504	torsion_product_variable_change
 w835510	ratioDenominatorIndex
@@ -2872,6 +2878,7 @@ w843459	isMatrix_comp
 w843468	hRatioLe
 w843473	orderIdeal
 w843511	is_closed_realizable_vectors
+w843543	wittVector_mul_p_pow_coeff
 w843549	hValueMem
 w843581	pushforwardFrame
 w843598	mem_lineFamily_iff
@@ -3490,6 +3497,7 @@ w852601	mixed_shimura_second_consequence
 w852607	sum_dist_geodesic_proj_le
 w852636	wt_combined_mask
 w852642	replicateSum
+w852644	weightsCoprime_ev_mem_of_weightAtLeast
 w852646	EffectiveDivisibility
 w852667	hGJ
 w852673	ht_algEquiv
@@ -3686,6 +3694,7 @@ w855403	abs_signed_sum_le_sum_abs
 w855414	shear_add_hom_surjective
 w855427	extend3
 w855438	generator_intertwines_frame_j
+w855480	exactWeightIndexSet
 w855494	FiltrationProfiles
 w855532	SizedIndex
 w855572	hSizeBound11
@@ -3736,6 +3745,7 @@ w856426	uniform_box_bound_of_inputs
 w856438	tower_combined_bound_le
 w856452	BoxLawRowOp
 w856455	nu_pow_slice_weight_bound
+w856459	effectiveCoprimeFormValueBound_of_withConstant
 w856467	exists_derivation_decomposition
 w856468	extract_constant_term
 w856469	hom_app_le_iff_psi_le
@@ -4374,6 +4384,7 @@ w866089	canonical_height_lower_of_abc
 w866146	le_vanishing_order_iff_factorization
 w866150	logDeriv_add
 w866182	hUpperIneq
+w866188	unitWeight_fin_two
 w866190	hTriple
 w866230	tower_of_log_shift_closure
 w866242	hcNeUl
@@ -4423,6 +4434,7 @@ w866945	exists_expansion_of_scaled_blocks
 w866955	hDiscretizeStep
 w866984	dual_count_cover
 w866993	box_law_of_small_total_variation
+w867012	relationSpace_mono
 w867021	residueMatrix_eq_coeffMatrix
 w867032	rec_bound_sum_le
 w867040	grid_label_norm_le
@@ -6435,6 +6447,7 @@ w898147	hInfty
 w898149	four_multiples_of_subgroup_condition
 w898159	hDepends4
 w898168	PolynomialTranscendenceBound
+w898195	transferMap_mem_weightAtMost_of_totalDegree_le
 w898197	val_sup_add_val_inf
 w898202	upperStack_bot
 w898231	hHLeLo

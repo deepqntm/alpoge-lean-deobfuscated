@@ -435,6 +435,7 @@ w506487	restrictMatrix
 w506500	normal_hull_of_valuation_fixed
 w506512	map_vector_rename
 w506519	AuxiliaryPolynomialExistence
+w506549	mem_coeffVanishingSubgroup_iff
 w506559	tower_comp
 w506577	mix_rows_up
 w506619	prod_constraintOp
@@ -452,6 +453,7 @@ w506801	line_family_fiber_eq_infty
 w506823	matrix_pair_ex_sum_le
 w506827	four_pairing_skew
 w506833	pair_coords_subset_initial
+w506843	sub_coeff_eq_zero_iff_coeff_eq
 w506849	modular_coeff_eq_eval
 w506856	conjugate_ratio_height_le
 w506880	hScaledSizeParams
@@ -512,6 +514,7 @@ w507740	hWeightedSumHeight
 w507745	entropy_eq_local_entropy
 w507759	padding_ne_zero
 w507768	eq_indicatorPoint_of_T_ne_zero
+w507795	wittMonomialEval_factor_lead
 w507814	liftExponent
 w507826	hLoGYBound
 w507849	secondErrorBound
@@ -1972,6 +1975,7 @@ w529775	move_le_move_iff
 w529783	number_field_extra_input
 w529805	hTGBound
 w529812	smul_mem_map_smul_one
+w529834	wittVector_mul_coeff_decomp
 w529848	height_le_inverse_diffs_logHeight
 w529857	srcGramOfEventuallyEq
 w529895	exists_kappa_finite_small
@@ -2494,6 +2498,7 @@ w538339	rothConstantFromSelection
 w538345	copy_restriction_eq_iff
 w538346	projectCoefficients
 w538380	hRho7
+w538390	finSuccEquiv_coeff_isWeightedHomogeneous
 w538395	hScaledYBound
 w538399	mem_replicate_iff
 w538411	neg_choose_shift_bound
@@ -2572,6 +2577,7 @@ w539613	not_exposed_of_class_not_mem
 w539617	le_of_inv_unit_block_ne_zero
 w539626	hWHeight
 w539633	hDistSwap
+w539635	mem_coeffVanishingSubgroup_of_nonpos
 w539637	order_mul_log_norm_eq_log_pos_inv
 w539654	hT0Bound
 w539661	intRestricts_prod_of_fiber_card_le
@@ -2851,6 +2857,7 @@ w543687	hEta4
 w543696	mem_C
 w543727	translateFiltration_monotone
 w543731	val_mono3
+w543746	coprimeFormValueBoundWithConstant_of_uniformVanishing
 w543778	hNEtaLower
 w543800	j_integral_expansion
 w543852	flatten_action_eq_prod
@@ -3045,6 +3052,7 @@ w546539	hSmulApproximation
 w546552	one_le_max_abs_of_coprime2
 w546555	tailControlledFromUniform
 w546564	scaleConst
+w546622	approx_lower_bound_of_coprimeFormValueLogBound
 w546623	tower_block_succ_bound
 w546628	is_measured_system_ultraRel
 w546640	nonempty_frame_of_cartan
@@ -3408,6 +3416,7 @@ w551979	firstMoment_base_eq_H_zero
 w551995	quotient_span_finrank_add_one_le
 w552000	ht_nonneg
 w552017	hTruncateSupported
+w552036	hasWittDegreeBound_wittVariables_linearFormFiltration
 w552076	hBaseMin
 w552085	exposed_of_quadratic_max
 w552095	hFCastLeE
@@ -4339,6 +4348,7 @@ w566136	fromIterPoly
 w566162	rho_linear_bracket
 w566167	ev_mem_filtration_of_slot_bound
 w566169	TraceOrthogonalDecomposition
+w566172	finSuccEquiv_coeff_eq_zero_of_gt_degree
 w566174	derive_mahler_bound_of_balance
 w566186	coordinate_half_plane_properties
 w566188	dual_points_input

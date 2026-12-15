@@ -72,6 +72,7 @@ w601026	hcPrimeLe
 w601061	exists_shifted_base_encoding
 w601080	prime_filtration_find
 w601121	dim_ultraproduct_image
+w601173	submodule_mul_le_mul_of_le
 w601221	hTermNonneg7
 w601235	prod_pow_mem_submodule_pow
 w601267	hFourLeGSeventyTwo
@@ -610,6 +611,7 @@ w609275	hLenUnit
 w609277	truncExp_of_single_coord
 w609296	windowIndicator
 w609340	map_val_eq_uniform
+w609354	isWeightedHomogeneous_wittStyleSum
 w609358	vanishingOrder_sub_one_of_neg
 w609359	prime_representatives_eq_insert
 w609369	hPow120Le
@@ -948,6 +950,7 @@ w614439	asymp_monotone_rescaled
 w614446	hSizeAux8
 w614450	universalSubmodule
 w614461	X_zpow_mul_div_mem_infty
+w614481	lowFirstWeightIndexSet
 w614502	hLogCubeLe
 w614512	exists_log_le_linear2
 w614518	volume_fd_diff_fdo_eq_zero
@@ -1115,6 +1118,7 @@ w616836	finrank_degreeLT_succ
 w616839	weightPushforward
 w616844	CertificateFamily
 w616845	const_div_J_small
+w616865	rpow_le_of_log_mul_le
 w616867	cone_mem_smul
 w616879	filtrationDist_sq_eq_integral
 w616886	independent_copy_average_limits
@@ -1207,6 +1211,7 @@ w618128	vonMangoldtSeries
 w618132	IntegralPointReductionStatement
 w618152	hARel
 w618172	eval_with_bounds
+w618185	coeffVanishingSubgroup_antitone
 w618193	hMulT
 w618199	hNLogY2
 w618230	Reduction5
@@ -2099,6 +2104,7 @@ w631022	ShiftedBoxes
 w631035	aeval_homogenize
 w631038	hIdealNormPos
 w631040	BalancedWords
+w631060	rpow_lt_of_log_mul_lt
 w631102	hXPosNondeg
 w631134	hSpec16
 w631147	DeriveLogDerivativeEscape
@@ -2300,6 +2306,7 @@ w634008	norm_zeta_eq_one
 w634014	b_level_zero
 w634039	groupLaw_fibreLimit_indep
 w634043	BinaryForms
+w634088	WittMulCoeff
 w634108	uniform_torsion_order_bound
 w634111	sum_val_sub_degree_le_gram
 w634149	permIndex
@@ -3017,6 +3024,7 @@ w644980	hLowEstimate
 w644997	restrictToOriginalCoordinate
 w645002	productCone
 w645023	mod_approx_mono
+w645061	IndexCountingInequality
 w645075	tendsto_pairing2
 w645079	fiber_valuation_le_add_shift
 w645085	interval_lift_interval_map
@@ -4203,6 +4211,7 @@ w662427	constructCellRepresentation
 w662433	hPowNonnegQ
 w662444	setup_exists
 w662483	rel_upper_shift_down_tendsto_zero
+w662543	dehomogenizeBinary_coeff_of_le
 w662577	defect_le_of_abs_value_pow
 w662584	rel_read_eq
 w662604	dist_proj_eq_of_flat
@@ -4276,6 +4285,7 @@ w663607	hLocalSpec
 w663627	hSizeAux7
 w663660	conditional_basis_shear_word_point
 w663671	localizationMap
+w663720	mul_mem_coeffVanishingSubgroup
 w663724	BusemannBoxSumLowerBound
 w663743	batched_box_rep_congr_weight
 w663769	hPTLePTPow
@@ -4372,6 +4382,7 @@ w665057	mult_matrix_expand_submatrix
 w665059	isFrame_unipotent_shift
 w665064	smul_partition_index_of_renaming
 w665068	hProjMono
+w665081	WittAdic
 w665094	hDigitNineNonneg
 w665105	finset_box_sum_insert_of_flat
 w665127	eventually_lambda_power_absorption
@@ -4386,6 +4397,7 @@ w665327	pluriform_evaluation_of_basis
 w665330	b6_of_unit_scale_change
 w665336	hNeZero6
 w665339	encodedMonomial
+w665342	wittMonomialEval
 w665346	hAll3
 w665369	dist_sup_le_add
 w665378	neg_twelfth_power_bound
@@ -4453,6 +4465,7 @@ w666350	hOmegaCastLePow
 w666352	hSqrtFactorLe
 w666408	tensor_eval_eq_zero_of_contractions
 w666415	tangent_span_mono
+w666430	finsupp_fin_two_ext
 w666504	hkBound7
 w666607	EstimatesImplyExceptionalJBounds
 w666621	hFTendstoTop
@@ -4739,6 +4752,7 @@ w671070	hFourMulAddLe
 w671071	hLogQLeMulLogM
 w671091	exists_hash_family
 w671106	tagged_selector_injective
+w671108	sylvester_entry_isWeightedHomogeneous
 w671118	hRatioPowTwoNLeExp
 w671132	hDigitSumNine
 w671133	pow_mono
@@ -4858,6 +4872,7 @@ w672982	doubleExpPow_eq
 w673009	hRatioBound7
 w673012	hOneLeCard
 w673071	encode_dominates_parameters
+w673075	wittVector_hensel_lift
 w673097	hDAddLe
 w673099	mem_constructibleSet_ker_iff
 w673103	isometry_mapFiltration
@@ -5529,6 +5544,7 @@ w683294	step_const
 w683295	radius3
 w683317	segre_closed_of_polynomial_maps
 w683326	hComponents3
+w683329	renamePairToTriple_transferMap
 w683356	slot_optional_label_card_le
 w683382	matrixBlock
 w683391	bound_le_pole_add_input
@@ -5616,6 +5632,7 @@ w684412	exists_bilinear_step_congr_pow_two
 w684419	lift_interval_map
 w684421	coeff_rename_mul_rename
 w684433	generated_mem_approxClosure
+w684443	coprimeFormValueLogBound_of_combinedExponent
 w684456	eval_segre_rename_left
 w684457	hQOnePrimeMulPowLe
 w684511	hLogRhoLe
@@ -5902,6 +5919,7 @@ w688777	InertiaFixedNormDescent
 w688782	final_consequence
 w688785	triple_box_assoc
 w688795	nearProfile_nonneg
+w688800	renamePairToTriple_mem_weightAtMost
 w688813	combined_polynomial_bound
 w688841	hXLoc
 w688876	rel_le_rel_map_of_left_inv
@@ -6437,6 +6455,7 @@ w697127	sum_log_primes_le_log
 w697142	card_symbol_fiber_perm
 w697145	mul_submatrix_cols
 w697155	hcLower2
+w697161	homogeneous_support_coord_sum
 w697209	antitone_saturation_spanStep
 w697214	eventually_monotone_approximation
 w697222	pairExpansion_agree_off
@@ -6571,6 +6590,7 @@ w699330	hOneLeSPow
 w699337	rat_linear_ext_on_scaled_lattice
 w699373	recursiveBound_mono_depth
 w699384	contractFibers
+w699418	computableCoprimeFormValueBound_of_uniformVanishing
 w699432	step_centeredIndicator
 w699459	abs_log_ceil_exp_sub_le
 w699478	iSup_step_of_tendsto_above

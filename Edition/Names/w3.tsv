@@ -744,6 +744,7 @@ w311548	hGLowerS9
 w311565	hEntry3
 w311569	norm_weightedSlopeSum_sq
 w311572	hExpKTwoEtaLe
+w311627	derivativeShift_mem_null_add_relation
 w311679	dist_pointToModel_le_add
 w311705	shared_consequence
 w311708	transportPolytope
@@ -1064,6 +1065,7 @@ w316009	shearedGrading_zero_up
 w316018	deformed_positions_finite
 w316019	sectionMassDefect
 w316028	hTwoLeN3
+w316031	wittMul_support_weight_eq
 w316087	importedTypeI
 w316092	continuous_comp_torusMap
 w316103	hProdRoots
@@ -1197,6 +1199,7 @@ w318093	integral_hinge_gaussianPair
 w318094	hQPrimeLeTwoQ
 w318104	gram_H_H_of_linearIndependent
 w318114	ProfileRealizations
+w318135	rothKappaSqBoundOfPowBound
 w318141	norm_lt_one_of_prime_pow_one_dvd
 w318155	four_input_consequence
 w318174	continuous_localPairing_truncate
@@ -1999,6 +2002,7 @@ w330664	tendsto_lifted_level_function
 w330695	reflect_of_not_mem_both
 w330697	LocalBoundsOfTorsionRealization
 w330700	log_norm_specialized_root_le
+w330731	firstCoordinateWeight
 w330732	hGMem
 w330758	growth_label_node_surjective
 w330774	hValueBounds
@@ -2445,6 +2449,7 @@ w337482	double_exp_le_iteration_size
 w337512	comap_ideal_le_map
 w337547	hCFSpec
 w337553	hISpec3
+w337580	exponentialRothParametersExistProof
 w337609	hSplit5
 w337652	logHouse_intCast
 w337675	hypersurface_witnesses_of_aux_data
@@ -2488,6 +2493,7 @@ w338154	hProdNonneg3
 w338160	isFinite
 w338186	weight_add_smul
 w338200	parameterSplitFrac
+w338210	natDegree_derivative_eq_sub_one
 w338231	no_vanishing_bounded_poly_iff
 w338247	degree_to_finsupp
 w338276	log_height_le_of_nonzero_coords
@@ -3075,6 +3081,7 @@ w347133	hSizeFirst
 w347156	hNuMinimal
 w347162	inner_le_limitPairing
 w347166	differential_coordinates_bijective
+w347173	prod_mem_coeffVanishingSubgroup
 w347187	hInFixedPolar
 w347194	hTLeHT
 w347205	importedBaseBound
@@ -3606,6 +3613,7 @@ w354365	exists_compactSupport_extension_of_continuousOn
 w354414	exists_limit_tower
 w354423	exists_integral_nonzero_jacobian
 w354428	combined_errors_le_evaluationError
+w354489	binaryHomog_support_degree_sum
 w354497	dyadic_grading_proj
 w354531	finiteRenamingGroup
 w354554	hSqrtMulSelf
@@ -4070,6 +4078,7 @@ w361301	hLogQZeroBounds
 w361309	dot_product_integral_of_integral
 w361312	hReducedNondeg
 w361322	cell_up_snd
+w361328	wittMul_support_coord_mul_le
 w361357	dim_eq_map_add_ker
 w361364	norm_unit_pow_mul
 w361381	supportToDivisibility
@@ -4176,6 +4185,7 @@ w362909	hWDet
 w362913	hPUpper2
 w362915	isFormula_boundedAnnihilating
 w362924	four_mul_cube_le_coordinate_factor
+w362952	isWeightedHomogeneous_wittMul
 w362966	routed_inputs_graph_size_bound
 w362968	hMulVec
 w363009	preliminary_consequence_input
@@ -4253,6 +4263,7 @@ w364097	hEllLeM
 w364099	exists_push_glue_val_le_average
 w364122	exists_hom_of_kernel_preserving
 w364166	hValInfA
+w364179	submodule_mul_le_mul
 w364190	T_split_right
 w364198	shifted_squares_satisfy_conditions
 w364217	real_sign_mul_eq_abs
@@ -5062,6 +5073,7 @@ w376341	hIndepYW
 w376357	hInvRNonneg
 w376406	derivation_mem_of_mem_adjoin
 w376419	exists_flat_digit_support_cone
+w376441	hasWittDegreeBound_zero_linearFormFiltration
 w376445	aeval_cons_one_X
 w376482	exact_pow_dvd_unit_mul_pow
 w376483	WittLinearFactorizationExists
@@ -5505,6 +5517,7 @@ w383250	arithmetic_action_mem_stabilizer
 w383267	hUpperAux
 w383284	rel_vector_sup_base
 w383285	gridContraction_le_of_sequential
+w383297	p_pow_dvd_iff_coeff_eq_zero
 w383313	hQZero
 w383321	GammaOneEisensteinCharacterization
 w383336	hFamilyWithin
@@ -6384,6 +6397,7 @@ w396925	IsAdmissible3
 w396931	tail_mul_endo_mul_tail_of_stab
 w396939	exists_bounded_int_normalization
 w396965	hScaleArg
+w396972	wittCoeff_mem_vanishingWeightIdeal
 w396986	prod_root_homs_eq_norm
 w396987	proj_zero2
 w397003	tower_bound_of_le_two_pow
@@ -6408,6 +6422,7 @@ w397303	global_bound_of_local_Ioc_bound
 w397350	dist_sq_ge_of_midline_bound
 w397363	kerFixedField
 w397400	mem_vanishing_of_mul_of_ev_ne_zero
+w397406	rothTypeApproximationWithConstant_of_uniformVanishing
 w397415	rescaledSupportFiber
 w397419	inner_f_h_eq_neg_pairing
 w397478	hProbEq

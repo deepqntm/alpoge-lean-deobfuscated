@@ -63,6 +63,7 @@ w101100	translate_sub_const_coeff
 w101116	map_cubic_separable_of_disc_ne_zero
 w101145	hBoxLow
 w101146	divAt_zero_iff_mem_integer2
+w101148	unitWeight_finsuppCons
 w101152	hQZeroBounds
 w101167	pull_growth_and_degree
 w101176	rel_map_map_of_left_inverse
@@ -1178,6 +1179,7 @@ w118141	tendsto_heightAt
 w118146	RadicalProdSubmultiplicative
 w118164	exists_scalarExtension_quotient
 w118172	triple_form_loc
+w118175	NormalizingAutomorphismExists
 w118187	factor_le_one_of_prod_eq_one
 w118215	hBetaTLe
 w118237	rowCount_le
@@ -1500,6 +1502,7 @@ w122741	hKeyZeroOne
 w122755	SchemeMatrixComparison
 w122767	mapSup
 w122768	permute_word_positions_assignment
+w122797	totalDegree_X_pow_mul_X_pow_le
 w122798	hZeroAux5
 w122806	towerImage
 w122819	hsAux
@@ -1886,6 +1889,7 @@ w129107	iterFrob_wittVars_coeff
 w129112	locally_injective_of_deriv_ne_zero
 w129118	hRBound9
 w129128	hOneLeLPow
+w129140	natDegree_le_of_coprime_mul_eq
 w129159	forall_paired_vector_iff
 w129160	range_one_sub_projector_succ
 w129167	totalDegree_aeval_le_mul
@@ -2074,6 +2078,7 @@ w132024	hGrowthRateMul
 w132032	exists_firstMoment_extension_empty
 w132038	hActionAux
 w132041	hDecomp4
+w132066	verschiebung_iterate_one_mul_coeff
 w132099	hOmegaDvdQ
 w132131	iterate_nonvanishing_of_pos_degree
 w132161	hTReal
@@ -2187,6 +2192,7 @@ w133927	hDigitSumMono
 w133930	hOneDivT
 w133955	model_commutative_of_generic_fiber
 w133965	rationalDistancePoint_injective
+w133968	pairToTripleCoordIndex
 w133974	supportFiberLimit_add_weighted
 w133998	left_le_sum
 w134021	aeval_monomial_sum
@@ -3261,6 +3267,7 @@ w150478	exists_specialization_subalgebra
 w150486	hRepAPrime
 w150490	inner_eq_zero_of_additive
 w150513	mem_valuationPowerIdeal_iff
+w150521	coprimeFormValueLogBound_mono_exponent
 w150537	scale_slot_variable
 w150539	locally_principal_of_cartier
 w150540	dimension_and_search_soundness
@@ -3425,6 +3432,7 @@ w152904	hSpan2
 w152914	LaurentBranchExistence
 w152924	half_quotient_le_mul_sub
 w152933	gram_pair_comb_shear_eq
+w152936	mem_vanishingWeightIdeal_of_nonpos
 w152944	slope_grading_down
 w152958	gram_b_f0
 w152979	tensor_pow_smul
@@ -3468,6 +3476,7 @@ w153684	target_embedding_eq_lim_const
 w153687	boundary_distance_log_bound
 w153709	pencil_norm_lower_bound
 w153710	localApply_reindex
+w153714	effectiveRothTypeApproximation_of_withConstant
 w153720	hLogSigmaNonneg2
 w153726	neg_log_elliptic_poly_value_le
 w153739	exists_int_polynomial_clear_denoms
@@ -3913,6 +3922,7 @@ w160817	hMDeltaNonneg
 w160819	powerfulValueBound
 w160833	card_jetIndex
 w160841	prime_power_result_of_recurrence
+w160844	coprimeFormValueLogBoundFamily_of_selection
 w160857	IsDyadicMultiple
 w160869	sparse_bounded_one
 w160872	mod_approx_of_product_uniform
@@ -4443,6 +4453,7 @@ w169011	gadgetCopy_shiftedStep_tensor
 w169013	offCoordinateLift_hat
 w169026	hHZeroLeH
 w169031	LevelEightTheta
+w169049	mul_mem_mul_weightAtMost_add
 w169061	mapCompat
 w169066	right_intermediate_consequence
 w169074	reduceEnd_frobeniusLift
@@ -4795,6 +4806,7 @@ w174056	discriminant_ratio_pow_nonvanishing
 w174063	slotCompression_zero_one
 w174094	hSlotCompress
 w174101	shiftEq
+w174107	evalBinaryPoly_one_zero_eq_coeff
 w174111	weightedDigitVector_neg
 w174121	hOneLe9
 w174129	hPlanBetaEq
@@ -4850,6 +4862,7 @@ w175089	val_sup_eq_measure_union
 w175093	box_of_scheme
 w175178	hQXSqLe
 w175206	ratios_eq_of_proportional
+w175216	squarefree_dehomogenizeBinary
 w175219	hIdentity4
 w175227	strong_plane_bound_of_linear_discr
 w175273	MixedShimura3
@@ -5633,6 +5646,7 @@ w187543	hEvLeOne
 w187560	two_mul_dist_le_of_geodesics
 w187603	mu_monomial_kernel_le_top_kernel
 w187632	hThreeLe2
+w187646	log_degree_height_factor_le
 w187757	stable_toList_toFinsupp
 w187761	hmSpan
 w187776	hFixedW

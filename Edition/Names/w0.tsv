@@ -1024,6 +1024,7 @@ w015237	height_int_cast_le
 w015241	hNFourBound
 w015252	short_curve_padic_base_change
 w015256	outputL
+w015259	thueSiegelAdmissibleChernoff_dimensionParameter
 w015269	hMapBounded
 w015279	hZPowNonneg2
 w015299	map_mul_matrix_comp
@@ -1504,6 +1505,7 @@ w022911	explicit_abc_faltings_bound
 w022916	endpointWeights
 w022956	hGIter
 w022964	hRhoLogBound
+w023000	xyPower_mem_null_of_derivative_relations
 w023002	block_one
 w023011	canonicalLift_monotone
 w023032	shearValue
@@ -1638,6 +1640,7 @@ w024786	smul_box_sum
 w024811	hXLogSqLeZ
 w024814	hTPowPos
 w024850	hQZeroLeZ2
+w024851	derivative_coeff_isWeightedHomogeneous
 w024864	exists_monic_integral_relation
 w024891	two_layer_pairing_iff
 w024906	hPullbackW
@@ -1830,12 +1833,14 @@ w028058	nu_one
 w028059	comp_reindex
 w028071	two_mul_le_mul_div
 w028085	shear_b2
+w028091	dehomogenizeBinary_map
 w028103	skolem_auxiliary_input
 w028128	hDeltaGe
 w028139	map_kronecker_le_tensor
 w028141	hLogInvEpsLe
 w028164	nu_subadditive_mono
 w028171	translate_translate
+w028182	renamePairToTriple_transfer_X_pow
 w028184	hKSpec2
 w028186	map_tower_eq_top
 w028209	chart_penalty_eq_log_norm
@@ -2213,6 +2218,7 @@ w034203	zeta2
 w034216	cone_disc_bound_mono
 w034234	surjective_base_of_right_inverse
 w034256	frobeniusFamilyScore_supermodular
+w034261	coeffVanishingSubgroup
 w034299	exists_homogeneous_jet_indicator
 w034311	local_power_map_of_congruence
 w034334	ComplexPeriodIntegrability
@@ -2479,6 +2485,7 @@ w038366	hE5
 w038371	hXEq
 w038398	nonconstant_of_scaled_perm
 w038401	LogFormHeightTransfer
+w038435	primeSelectionBound_of_uniformIntegerVanishing
 w038460	level_update_le_factorial_mul
 w038467	hOneLeTG
 w038478	PlanarSupport2
@@ -3012,6 +3019,7 @@ w046748	mem_of_forall_inj_ret_mem
 w046760	hAevalZero2
 w046779	TateDichotomyFromReductionSteps
 w046789	hLogHLeTSq
+w046792	exists_coprime_reduced_fraction
 w046820	monomialValue
 w046848	encard_le_degree_of_eval_eq_zero
 w046870	hYInPolar
@@ -3170,6 +3178,7 @@ w049227	reindex_measure
 w049257	FrameEstimates
 w049265	antitoneOn_corrected_rayPairingApprox
 w049276	IsPosSignRep
+w049290	wittCoordWeight_2
 w049290	wittInputWeight
 w049305	le_left_of_shiftedPair_le
 w049318	hm1Pos
@@ -3319,6 +3328,7 @@ w051245	theta_comp_ne_zero
 w051271	exists_pow_fixes_finset
 w051283	of_packed_stages
 w051356	hLocPairZB
+w051364	dehomogenizeBinary_natDegree_le
 w051373	hTauCases
 w051387	rat_cubic_eq_map_int_cubic
 w051390	exists_fixed_orientation_on_support
@@ -3510,6 +3520,7 @@ w053961	sub_negY_sq_eq_two_cubic
 w053979	algebraic_of_integral_generating_ring
 w053983	submodule_product_and_power_rules
 w053989	trueTail
+w054002	hasWittDegreeBound_map_C_wittLinearForm
 w054016	entropy_inf_of_disjoint_support
 w054018	subset_line_or_reference_points
 w054024	hMinA
@@ -3730,6 +3741,7 @@ w057364	hvAux7
 w057370	fixing_subgroup_fixes_algebraic
 w057378	logHeight_step_point_le
 w057403	hBadLocusCard
+w057426	dehomogenizeBinary_coeff
 w057438	hKTwoLtAddOne
 w057469	hInvMul
 w057475	transfer_layout_cost_bounds
@@ -4960,6 +4972,7 @@ w076173	map_null_le_of_compatible
 w076207	corresponding_image
 w076223	dim_zero_of_trivial_pp_inter
 w076243	hN3
+w076270	weightAtMost_mono_2
 w076287	mem_of_monoElt_mem
 w076313	roundedStageDegree
 w076317	firstMoment_lowLift_eq_zero
@@ -4982,6 +4995,7 @@ w076671	hGramCenterLower
 w076686	hRhoLeTheta
 w076694	quotFloor
 w076697	CuspFormSizeBound
+w076707	pairToTripleCoordIndex_injective
 w076732	hMeasA
 w076759	Auxiliary5
 w076769	integral_le_shift_mul_bound
@@ -5815,6 +5829,7 @@ w089736	gPrime
 w089755	certificate_boxes
 w089762	det_representatives_zero_iff
 w089774	shear_neg_eq_inv
+w089804	finSuccEquiv_coeff_top_degree
 w089809	CommonEvaluationBases
 w089868	app_mem_imageClosure
 w089869	forall_mem_projective_image
@@ -6378,6 +6393,7 @@ w098475	combination_congr_of_equiv
 w098485	importedDiscIsPsi
 w098546	nonempty_of_branch_restrict_ne_zero
 w098554	pointsMapOfHom
+w098619	exists_support_min_coord
 w098629	NaturalLimit
 w098630	reduced_generator_eq_single_comb
 w098646	hThetaBound3

@@ -877,6 +877,7 @@ w714165	hasGaussianMoments_zero
 w714227	ex_ne_zero
 w714229	WeightedProjectiveInterpolation
 w714258	hAddPairB
+w714259	finsuppCons_apply_one
 w714299	TorsionResults
 w714305	hEpsBound3
 w714307	cDefect
@@ -1156,6 +1157,7 @@ w718701	isIndex_prod_iff
 w718706	exists_balanced_row_permutation
 w718714	scaled_horizontal_mem_convex_hull
 w718734	two_mul_add_two_le_T
+w718748	rothMainPowerInequality
 w718756	hApproxValid
 w718762	exists_generated_preimage2
 w718768	hTwoKThetaLeZ
@@ -1228,6 +1230,7 @@ w719942	grid_node_embedding
 w719974	hUpper9
 w719995	below_of_le_base
 w720009	fixed_torsion_bound_of_cm_properties
+w720023	unitIntWeight_fin_one
 w720035	entry_eq_point_indicator
 w720043	generic_stalk_comp_structure
 w720078	y_den_sq_eq_x_den_cube
@@ -1912,6 +1915,7 @@ w730879	hGramLe2
 w730880	gram_rel_mono
 w730889	hEllLower2
 w730890	hEEq
+w730895	chernoffImpliesRothApproximation_holds
 w730902	SiegelDataPowers
 w730937	hQqLower
 w731015	rothParametersExist_of_exponential
@@ -2371,6 +2375,7 @@ w738232	hSumBound8
 w738242	ceil_scaled_le
 w738265	excessComplexity
 w738275	one_le_level_weight
+w738292	dehomogenizeBinary
 w738298	hPowFiftyLower
 w738304	cast_rational_matrix_eq_int_cast
 w738339	abc_implies_integral_curve_bounds2
@@ -2428,6 +2433,7 @@ w739280	Applications
 w739290	conjugatePairPoly
 w739297	hSumErrorBound
 w739301	extendedRep_stable
+w739323	linearFormVanishingFiltration
 w739330	exists_unit_bound
 w739344	comap_valuation_eq_one
 w739387	additional_joint_input_proof
@@ -2592,6 +2598,7 @@ w741875	hGnLeT
 w741879	value_eq_sum_chart_derivatives
 w741881	polynomialRothConstantComputable_holds
 w741882	exists_finite_transcendence_basis
+w741894	resultant_ne_zero_of_no_common_factor
 w741909	hMeasAbove
 w741925	stageConst_bounds
 w741929	prime_filtration_degree
@@ -2737,6 +2744,7 @@ w743982	hbLower
 w744000	mem_up_iff
 w744003	channelSide
 w744018	arithmeticAction_smul_apply
+w744031	exactWeight_mem_weightAtMost_of_le
 w744033	algebraic_independence_witness
 w744038	cast_choose_add_prime_pow
 w744042	tripleNormLimit
@@ -2801,6 +2809,7 @@ w744766	hRegular8
 w744769	hBlockBound
 w744802	level_budget_ineq
 w744804	frobeniusLift_X
+w744804	transferMap_X_eq_pow
 w744841	NumberFieldAbcToRecurrenceRadical
 w744846	exists_energy_decrement
 w744860	split_neg
@@ -3664,6 +3673,7 @@ w758671	hKtSqNonneg
 w758675	hEightTLeTFifth
 w758698	exists_isometry_fixed_iff_stable
 w758712	exists_truncated_step_projections
+w758724	wittMonomialEval_eq_zero_of_low_coeffs
 w758725	indep_coord_forms_of_disjoint
 w758730	hInvSize
 w758750	hPhiBaseNorm
@@ -4014,6 +4024,7 @@ w763920	exists_grading_with_upperTails
 w763942	multiIndexWeight_add
 w763949	exists_fraction_repr
 w763967	truncate_eq_iff_coeff
+w763967	truncate_eq_iff_coeff_eq
 w763974	threeBranch_totalRadius
 w763992	modular_relation_over_number_field
 w764005	loc_difference_quotient
@@ -5077,6 +5088,7 @@ w780931	identity_stack_eqv_identity
 w780938	hmP
 w780940	hBoundAux3
 w780988	two_pow_not_dvd_scaled
+w780991	WittPolynomialCoeffWeightBound
 w781018	hCardSumLe
 w781038	degreeOf_boxPolynomial_le
 w781040	coeff_complement_witt_shear
@@ -5625,6 +5637,7 @@ w788805	IsStrictCompleteFinite
 w788822	prefix_sub_spike_quadratic_le
 w788841	map_block_kernel_eq_inf
 w788873	digitFlat_mem_pair
+w788935	derivativeIdealContainsBinaryForm_holds
 w788938	upper_tail_factor_le_quarter
 w788951	hPowCancel
 w788968	rank_sub_idem_le_rel_add_rel
@@ -5810,6 +5823,7 @@ w791428	exists_derivation_map_iff
 w791438	c_simple_combination
 w791443	ShiftData
 w791454	dist_unit_steps_of_le
+w791463	monomialPowerEvalNonvanishing_holds
 w791464	exists_uniform_sup_size_bound
 w791470	SupportSelectors
 w791496	exists_local_subtraction_sections
@@ -6036,6 +6050,7 @@ w794828	hMulVecSurj
 w794859	hCardRestLe
 w794871	eq_of_cofinite_dist
 w794885	DerivativePreservesSupport
+w794907	computableRothTypeApproximation_of_uniformVanishing
 w794947	ThueHeightBound
 w794970	hEtaL
 w794991	stabilizerProjection
@@ -6126,6 +6141,7 @@ w796229	hYBetaPowLeQPowN
 w796235	block_element_fixed_initial
 w796297	hFormBound
 w796298	hSelfPairingLe
+w796316	weightsCoprime_wittLinearForm_coeff_mem
 w796348	sum_update_pair_mul
 w796358	bounded_ite_one_zero
 w796383	continuous_at_wp_deriv_translate
